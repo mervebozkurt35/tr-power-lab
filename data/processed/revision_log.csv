@@ -92,3 +92,7 @@ run_end,file,revised_days,oldest_age_days,to_3d,4_14d,15_31d,32_62d,over_62d
 2026-12-06,gas_daily.csv,4,6,1,3,0,0,0
 2026-12-06,wind_daily.csv,4,4,3,1,0,0,0
 2026-12-06,load_plan_daily.csv,6,6,3,3,0,0,0
+2026-12-07,core_daily.csv,1,1,1,0,0,0,0
+2026-12-07,gas_daily.csv,1,1,1,0,0,0,0
+2026-12-07,wind_daily.csv,1,1,1,0,0,0,0
+2026-12-07,load_plan_daily.csv,1,1,1,0,0,0,0
