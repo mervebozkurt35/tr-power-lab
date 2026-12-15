@@ -2,69 +2,69 @@
   "files": {
     "reservoirs_daily.csv": {
       "level": "ok",
-      "last": "2026-12-14"
+      "last": "2026-12-15"
     },
     "core_daily.csv": {
       "revisions": {
-        "values": 64,
-        "keys": 6,
-        "first": "2026-12-07",
-        "last": "2026-12-12",
+        "values": 13,
+        "keys": 1,
+        "first": "2026-12-13",
+        "last": "2026-12-13",
         "by_column": {
           "biomass_mwh": {
-            "values": 6,
-            "days": 6,
-            "max_abs_pct": 1.1
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": 1.0
           },
           "consumption_mwh": {
-            "values": 6,
-            "days": 6,
-            "max_abs_pct": 0.1
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": 0.2
           },
           "embedded_gen_est_mwh": {
-            "values": 6,
-            "days": 6,
-            "max_abs_pct": 0.5
-          },
-          "solar_mwh": {
-            "values": 6,
-            "days": 6,
-            "max_abs_pct": 2.1
-          },
-          "total_mwh": {
-            "values": 6,
-            "days": 6,
-            "max_abs_pct": 0.1
-          },
-          "peak_consumption_mw": {
-            "values": 6,
-            "days": 6,
-            "max_abs_pct": 0.1
-          },
-          "wind_mwh": {
-            "values": 6,
-            "days": 6,
-            "max_abs_pct": 0.1
-          },
-          "ptf_cons_weighted": {
-            "values": 6,
-            "days": 6,
+            "values": 1,
+            "days": 1,
             "max_abs_pct": 0.0
+          },
+          "gas_mwh": {
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": 0.6
+          },
+          "hydro_dam_mwh": {
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": 0.0
+          },
+          "hydro_river_mwh": {
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": 0.1
+          },
+          "lignite_mwh": {
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": 0.2
+          },
+          "other_mwh": {
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": 1.5
           }
         }
       },
       "revised_by_age": {
-        "to_3d": 3,
-        "4_14d": 3,
+        "to_3d": 1,
+        "4_14d": 0,
         "15_31d": 0,
         "32_62d": 0,
         "over_62d": 0
       },
       "level": "ok",
-      "rows": 5522,
+      "rows": 5523,
       "added": 1,
-      "changed": 6,
-      "last": "2026-12-13",
+      "changed": 1,
+      "last": "2026-12-14",
       "lag_days": 0
     },
     "core_monthly.csv": {
@@ -76,31 +76,11 @@
     },
     "gas_daily.csv": {
       "revisions": {
-        "values": 28,
-        "keys": 3,
-        "first": "2026-12-07",
-        "last": "2026-12-12",
+        "values": 21,
+        "keys": 1,
+        "first": "2026-12-13",
+        "last": "2026-12-13",
         "by_column": {
-          "gas_physical_exit": {
-            "values": 3,
-            "days": 3,
-            "max_abs_pct": null
-          },
-          "gas_physical_entry": {
-            "values": 3,
-            "days": 3,
-            "max_abs_pct": null
-          },
-          "gas_system_direction": {
-            "values": 3,
-            "days": 3,
-            "max_abs_pct": null
-          },
-          "bgp_buy_eur": {
-            "values": 1,
-            "days": 1,
-            "max_abs_pct": null
-          },
           "bgp_add_purchase": {
             "values": 1,
             "days": 1,
@@ -111,7 +91,12 @@
             "days": 1,
             "max_abs_pct": null
           },
-          "bgp_sell": {
+          "bgp_buy_eur": {
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": null
+          },
+          "bgp_buy_premium_pct": {
             "values": 1,
             "days": 1,
             "max_abs_pct": null
@@ -120,21 +105,36 @@
             "values": 1,
             "days": 1,
             "max_abs_pct": null
+          },
+          "bgp_sell": {
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": null
+          },
+          "bgp_sell_discount_pct": {
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": null
+          },
+          "bgp_sell_eur": {
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": null
           }
         }
       },
       "revised_by_age": {
         "to_3d": 1,
-        "4_14d": 2,
+        "4_14d": 0,
         "15_31d": 0,
         "32_62d": 0,
         "over_62d": 0
       },
       "level": "ok",
-      "rows": 3052,
+      "rows": 3053,
       "added": 1,
-      "changed": 3,
-      "last": "2026-12-13",
+      "changed": 1,
+      "last": "2026-12-14",
       "lag_days": 0
     },
     "gas_monthly.csv": {
@@ -146,10 +146,10 @@
     },
     "balancing_daily.csv": {
       "level": "ok",
-      "rows": 5522,
+      "rows": 5523,
       "added": 1,
       "changed": 0,
-      "last": "2026-12-13",
+      "last": "2026-12-14",
       "lag_days": 0
     },
     "balancing_monthly.csv": {
@@ -161,68 +161,68 @@
     },
     "wind_daily.csv": {
       "revisions": {
-        "values": 8,
-        "keys": 6,
-        "first": "2026-12-07",
-        "last": "2026-12-12",
+        "values": 2,
+        "keys": 1,
+        "first": "2026-12-13",
+        "last": "2026-12-13",
         "by_column": {
-          "rt_gen_wind_mwh": {
-            "values": 6,
-            "days": 6,
-            "max_abs_pct": 0.1
-          },
           "monitored_share_of_rt_wind": {
-            "values": 2,
-            "days": 2,
-            "max_abs_pct": 0.1
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": 0.5
+          },
+          "rt_gen_wind_mwh": {
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": 0.5
           }
         }
       },
       "revised_by_age": {
-        "to_3d": 3,
-        "4_14d": 3,
+        "to_3d": 1,
+        "4_14d": 0,
         "15_31d": 0,
         "32_62d": 0,
         "over_62d": 0
       },
       "level": "ok",
-      "rows": 2841,
+      "rows": 2842,
       "added": 1,
-      "changed": 6,
-      "last": "2026-12-13",
+      "changed": 1,
+      "last": "2026-12-14",
       "lag_days": 0
     },
     "load_plan_daily.csv": {
       "revisions": {
-        "values": 12,
-        "keys": 6,
-        "first": "2026-12-07",
-        "last": "2026-12-12",
+        "values": 2,
+        "keys": 1,
+        "first": "2026-12-13",
+        "last": "2026-12-13",
         "by_column": {
           "consumption_mwh": {
-            "values": 6,
-            "days": 6,
-            "max_abs_pct": 0.1
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": 0.2
           },
           "plan_error_pct": {
-            "values": 6,
-            "days": 6,
-            "max_abs_pct": 56.4
+            "values": 1,
+            "days": 1,
+            "max_abs_pct": 7.5
           }
         }
       },
       "revised_by_age": {
-        "to_3d": 3,
-        "4_14d": 3,
+        "to_3d": 1,
+        "4_14d": 0,
         "15_31d": 0,
         "32_62d": 0,
         "over_62d": 0
       },
       "level": "ok",
-      "rows": 5521,
+      "rows": 5522,
       "added": 1,
-      "changed": 6,
-      "last": "2026-12-13",
+      "changed": 1,
+      "last": "2026-12-14",
       "lag_days": 0
     },
     "ul_gen_daily.csv": {
@@ -243,23 +243,37 @@
       "level": "ok",
       "rows": 144,
       "added": 0,
-      "changed": 0,
+      "changed": 1,
       "last": "2026-12"
     },
     "congestion_province_monthly.csv": {
+      "revisions": {
+        "values": 4,
+        "keys": 2,
+        "first": "2026-12|TEKİRDAĞ",
+        "last": "2026-12|İSTANBUL-AVRUPA",
+        "by_column": {
+          "smp_total_tl": {
+            "values": 2,
+            "days": 2,
+            "max_abs_pct": 6.5
+          },
+          "smp_up_tl": {
+            "values": 2,
+            "days": 2,
+            "max_abs_pct": 6.5
+          }
+        }
+      },
       "level": "ok",
       "rows": 11808,
       "added": 0,
-      "changed": 0,
+      "changed": 2,
       "last": "2026-12"
     },
     "line_capacity_daily.csv": {
-      "level": "ok",
-      "rows": 10334,
-      "added": 8,
-      "changed": 0,
-      "last": "2026-12-08",
-      "lag_days": 5
+      "level": "warn",
+      "message": "no new rows in the window"
     },
     "line_events.csv": {
       "level": "ok",
@@ -272,30 +286,31 @@
       "level": "ok",
       "rows": 128,
       "added": 0,
-      "changed": 0,
+      "changed": 1,
       "last": "2026-12"
     }
   },
-  "warnings": [],
+  "warnings": [
+    "line_capacity_daily.csv: no new rows in the window"
+  ],
   "errors": [],
-  "mode": "weekly",
+  "mode": "daily",
   "notes": [
     "generation: EPİAŞ total matches sources plus net imports in 100.0% of hours.",
-    "bilateral_euas: raw columns ['date', 'contractAmount']; using date = 'date', quantity = 'contractAmount'.",
-    "ren_capacity: 1 rows have no source name and were left out."
+    "bilateral_euas: raw columns ['date', 'contractAmount']; using date = 'date', quantity = 'contractAmount'."
   ],
-  "checked": "2026-12-14 12:34",
+  "checked": "2026-12-15 18:27",
   "timezone": "Europe/Istanbul",
-  "yesterday": "2026-12-13",
+  "yesterday": "2026-12-14",
   "data_through": {
-    "core_daily.csv": "2026-12-13",
+    "core_daily.csv": "2026-12-14",
     "core_monthly.csv": "2026-12",
-    "gas_daily.csv": "2026-12-13",
+    "gas_daily.csv": "2026-12-14",
     "gas_monthly.csv": "2026-12",
-    "balancing_daily.csv": "2026-12-13",
+    "balancing_daily.csv": "2026-12-14",
     "balancing_monthly.csv": "2026-12",
-    "wind_daily.csv": "2026-12-13",
-    "load_plan_daily.csv": "2026-12-13",
+    "wind_daily.csv": "2026-12-14",
+    "load_plan_daily.csv": "2026-12-14",
     "ul_gen_daily.csv": "2026-10-31",
     "ul_gen_monthly.csv": "2026-10",
     "congestion_monthly.csv": "2026-12",
